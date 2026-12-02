@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAT0147 — Cálculo II para Economia — Yulia Petrova</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="mat0147.css">
+<script src="../../js/i18n.js"></script>
+<script src="../../js/app.js"></script>
+<!-- Esta página abre em português para quem ainda não escolheu um idioma no site -->
+<script>try{ if(!localStorage.getItem('lang')) window.LANG='pt'; }catch(e){ window.LANG='pt'; }</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="site-inner">
+    <a class="brand" href="../../index.html">Yulia Petrova</a>
+    <nav class="main" aria-label="Main">
+      <a href="../../index.html" data-i18n="nav.about">About</a>
+      <a href="../../publications.html" data-i18n="nav.publications">Publications</a>
+      <a href="../../teaching.html" aria-current="page" data-i18n="nav.teaching">Teaching</a>
+      <a href="../../talks.html" data-i18n="nav.talks">Talks</a>
+      <a href="../../uploads/Petrova_CV.pdf?v=2026-10" target="_blank" rel="noopener" data-i18n="nav.cv">CV</a>
+      <a href="../../uploads/Petrova_CV_short.pdf?v=2026-10" target="_blank" rel="noopener" data-i18n="nav.cvshort">CV short</a>
+    </nav>
+    <div class="controls">
+      <div class="langs" role="group" aria-label="Language">
+        <button data-lang="en" onclick="setLang('en')">EN</button>
+        <button data-lang="pt" onclick="setLang('pt')">PT</button>
+        <button data-lang="ru" onclick="setLang('ru')">RU</button>
+      </div>
+      <button id="themeToggle" onclick="toggleTheme()" aria-label="Toggle color theme">☾</button>
+      <button id="navToggle" class="navtoggle" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="pagehead">
+    <h1><span data-l="pt">Cálculo II para Economia</span><span data-l="en">Calculus II for Economics</span></h1>
+    <p class="lead" data-l="pt">MAT0147 · graduação em Economia (FEA-USP) · 2º semestre de 2026 · 91 estudantes · segundas 9h20–11h00, quartas e sextas 7h30–9h10</p>
+    <p class="lead" data-l="en">MAT0147 · BSc in Economics (FEA-USP) · second semester of 2026 · 91 students · Mondays 9:20–11:00, Wednesdays and Fridays 7:30–9:10. The course materials are in Portuguese.</p>
+    <nav class="toc" aria-label="Seções">
+      <a href="#descricao"><span data-l="pt">Descrição</span><span data-l="en">Description</span></a>
+      <a href="#conteudo"><span data-l="pt">Conteúdo</span><span data-l="en">Contents</span></a>
+      <a href="#guias"><span data-l="pt">Guias das aulas</span><span data-l="en">Lecture guides</span></a>
+      <a href="#listas"><span data-l="pt">Listas</span><span data-l="en">Problem sets</span></a>
+      <a href="#provas"><span data-l="pt">Provas e simulados</span><span data-l="en">Exams and mock exams</span></a>
+      <a href="#bibliografia"><span data-l="pt">Bibliografia</span><span data-l="en">Bibliography</span></a>
+      <a href="#turma"><span data-l="pt">A turma</span><span data-l="en">The class</span></a>
+    </nav>
+  </div>
+
+  <!-- ================================================= 1. DESCRIÇÃO -->
+  <h2 id="descricao"><span data-l="pt">Descrição</span><span data-l="en">Description</span></h2>
+
+  <p data-l="pt">Em economia quase nada depende de uma variável só: a utilidade depende das quantidades de vários bens, a produção depende de capital e trabalho, a demanda depende de preços e renda. Este curso é o cálculo dessas funções de várias variáveis. Cada ferramenta matemática entra junto com a pergunta econômica que ela ajuda a responder.</p>
+  <p data-l="en">In economics almost nothing depends on a single variable: utility depends on the quantities of several goods, output on capital and labour, demand on prices and income. This course is the calculus of such functions of several variables. Each mathematical tool comes together with the economic question it helps to answer.</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr>
+      <th><span data-l="pt">Matemática</span><span data-l="en">Mathematics</span></th>
+      <th><span data-l="pt">Economia</span><span data-l="en">Economics</span></th>
+      <th><span data-l="pt">Pergunta</span><span data-l="en">Question</span></th>
+    </tr></thead>
+    <tbody>
+      <tr>
+        <td><span data-l="pt">Vetores e produto escalar</span><span data-l="en">Vectors and the dot product</span></td>
+        <td><span data-l="pt">Cestas de bens, preços, reta orçamentária</span><span data-l="en">Bundles of goods, prices, the budget line</span></td>
+        <td><span data-l="pt">Quais cestas cabem no orçamento?</span><span data-l="en">Which bundles are affordable?</span></td>
+      </tr>
+      <tr>
+        <td><span data-l="pt">Curvas de nível</span><span data-l="en">Level curves</span></td>
+        <td><span data-l="pt">Curvas de indiferença, isoquantas</span><span data-l="en">Indifference curves, isoquants</span></td>
+        <td><span data-l="pt">Quais cestas dão a mesma utilidade?</span><span data-l="en">Which bundles give the same utility?</span></td>
+      </tr>
+      <tr>
+        <td><span data-l="pt">Derivadas parciais e gradiente</span><span data-l="en">Partial derivatives and the gradient</span></td>
+        <td><span data-l="pt">Utilidade e produto marginais, TMS</span><span data-l="en">Marginal utility and product, MRS</span></td>
+        <td><span data-l="pt">Quanto de um bem troco por outro?</span><span data-l="en">How much of one good do I trade for another?</span></td>
+      </tr>
+      <tr>
+        <td><span data-l="pt">Máximos e mínimos</span><span data-l="en">Maxima and minima</span></td>
+        <td><span data-l="pt">Lucro da firma</span><span data-l="en">The firm's profit</span></td>
+        <td><span data-l="pt">Quanto produzir?</span><span data-l="en">How much to produce?</span></td>
+      </tr>
+      <tr>
+        <td><span data-l="pt">Teorema da função implícita</span><span data-l="en">Implicit function theorem</span></td>
+        <td><span data-l="pt">Estática comparativa: mercado, IS–LM</span><span data-l="en">Comparative statics: markets, IS–LM</span></td>
+        <td><span data-l="pt">Se o imposto sobe, o que acontece com o preço?</span><span data-l="en">If a tax goes up, what happens to the price?</span></td>
+      </tr>
+      <tr>
+        <td><span data-l="pt">Multiplicadores de Lagrange</span><span data-l="en">Lagrange multipliers</span></td>
+        <td><span data-l="pt">Problema do consumidor e da firma</span><span data-l="en">The consumer's and the firm's problem</span></td>
+        <td><span data-l="pt">Qual é a melhor cesta, e quanto vale um real a mais de renda?</span><span data-l="en">What is the best bundle, and what is one more unit of income worth?</span></td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <!-- figura 1: o problema do consumidor -->
+  <div class="ifig" id="figLag">
+    <p class="ifig-title"><span data-l="pt">O curso numa figura: o problema do consumidor</span><span data-l="en">The course in one picture: the consumer's problem</span></p>
+    <p data-l="pt">Uma pessoa tem uma renda <i>R</i> para gastar em dois bens, por exemplo café e pão. Ela escolhe uma <b>cesta</b> (<i>x</i>, <i>y</i>): <i>x</i> é a quantidade do bem 1 e <i>y</i> é a quantidade do bem 2. Os preços por unidade são <i>p</i><sub>1</sub> e <i>p</i><sub>2</sub>, de modo que a cesta custa <i>p</i><sub>1</sub><i>x</i> + <i>p</i><sub>2</sub><i>y</i>. A <b>reta orçamentária</b> <i>p</i><sub>1</sub><i>x</i> + <i>p</i><sub>2</sub><i>y</i> = <i>R</i> (em azul) reúne as cestas que gastam toda a renda; a região sombreada são as cestas que cabem no orçamento.</p>
+    <p data-l="pt">A satisfação com cada cesta é medida pela <b>utilidade</b> <i>U</i>(<i>x</i>, <i>y</i>) = <i>x</i><sup><i>a</i></sup><i>y</i><sup>1−<i>a</i></sup>, em que <i>a</i> diz quanto o bem 1 pesa no gosto da pessoa. Cada curva cinza é uma <b>curva de indiferença</b>: cestas diferentes com a mesma utilidade. O <b>problema do consumidor</b> é escolher, entre as cestas que cabem no orçamento, a de maior utilidade:</p>
+    <p data-l="pt" class="formula">maximizar <i>U</i>(<i>x</i>, <i>y</i>) &nbsp;sujeito a&nbsp; <i>p</i><sub>1</sub><i>x</i> + <i>p</i><sub>2</sub><i>y</i> = <i>R</i>.</p>
+    <p class="ifig-sub" data-l="pt">Arraste o ponto preto pela reta orçamentária e mude os preços e a renda. O círculo laranja marca a cesta ótima.</p>
+    <p data-l="en">A person has an income <i>R</i> to spend on two goods, say coffee and bread. They choose a <b>bundle</b> (<i>x</i>, <i>y</i>): <i>x</i> is the quantity of good 1 and <i>y</i> the quantity of good 2. The unit prices are <i>p</i><sub>1</sub> and <i>p</i><sub>2</sub>, so the bundle costs <i>p</i><sub>1</sub><i>x</i> + <i>p</i><sub>2</sub><i>y</i>. The <b>budget line</b> <i>p</i><sub>1</sub><i>x</i> + <i>p</i><sub>2</sub><i>y</i> = <i>R</i> (in blue) collects the bundles that spend the whole income; the shaded region is the set of affordable bundles.</p>
+    <p data-l="en">Satisfaction with each bundle is measured by the <b>utility</b> <i>U</i>(<i>x</i>, <i>y</i>) = <i>x</i><sup><i>a</i></sup><i>y</i><sup>1−<i>a</i></sup>, where <i>a</i> says how much good 1 weighs in the person's taste. Each grey curve is an <b>indifference curve</b>: different bundles with the same utility. The <b>consumer's problem</b> is to choose, among the affordable bundles, the one with the highest utility:</p>
+    <p data-l="en" class="formula">maximize <i>U</i>(<i>x</i>, <i>y</i>) &nbsp;subject to&nbsp; <i>p</i><sub>1</sub><i>x</i> + <i>p</i><sub>2</sub><i>y</i> = <i>R</i>.</p>
+    <p class="ifig-sub" data-l="en">Drag the black point along the budget line and change prices and income. The orange circle marks the optimal bundle.</p>
+    <div class="ifig-grid">
+      <svg viewBox="0 0 440 430" role="img" aria-labelledby="figLag-t"><title id="figLag-t">Consumer's problem: budget line and indifference curves</title></svg>
+      <div>
+        <div class="ctl"><label><span><span data-l="pt">preço do bem 1</span><span data-l="en">price of good 1</span>, <i>p</i><sub>1</sub></span><output id="lag-p1-v"></output></label><input type="range" id="lag-p1" min="1" max="4" step="0.1" value="2"></div>
+        <div class="ctl"><label><span><span data-l="pt">preço do bem 2</span><span data-l="en">price of good 2</span>, <i>p</i><sub>2</sub></span><output id="lag-p2-v"></output></label><input type="range" id="lag-p2" min="1" max="4" step="0.1" value="1"></div>
+        <div class="ctl"><label><span><span data-l="pt">renda</span><span data-l="en">income</span>, <i>R</i></span><output id="lag-R-v"></output></label><input type="range" id="lag-R" min="6" max="14" step="0.5" value="12"></div>
+        <div class="ctl"><label><span><span data-l="pt">peso do bem 1 na utilidade</span><span data-l="en">weight of good 1 in utility</span>, <i>a</i></span><output id="lag-a-v"></output></label><input type="range" id="lag-a" min="0.2" max="0.8" step="0.05" value="0.5"></div>
+        <div class="ctl"><label><span><span data-l="pt">cesta ao longo da reta</span><span data-l="en">bundle along the line</span></span><output id="lag-s-v"></output></label><input type="range" id="lag-s" min="0.03" max="0.97" step="0.01" value="0.2"></div>
+        <dl class="read">
+          <dt><i>U</i>(<i>x</i>, <i>y</i>)</dt><dd id="lag-U"></dd>
+          <dt><span data-l="pt">TMS</span><span data-l="en">MRS</span> = <i>U<sub>x</sub></i>/<i>U<sub>y</sub></i></dt><dd id="lag-tms"></dd>
+          <dt><i>p</i><sub>1</sub>/<i>p</i><sub>2</sub></dt><dd id="lag-pr"></dd>
+          <dt><span data-l="pt">utilidade máxima</span><span data-l="en">maximal utility</span> <i>V</i>(<i>R</i>)</dt><dd id="lag-V"></dd>
+          <dt>λ = <i>V</i>′(<i>R</i>)</dt><dd id="lag-lam"></dd>
+        </dl>
+        <div class="status" id="lag-status"></div>
+        <button class="btn" id="lag-go" type="button"><span data-l="pt">Ir ao ótimo</span><span data-l="en">Go to the optimum</span></button>
+      </div>
+    </div>
+    <p class="note" data-l="pt">No ótimo a curva de indiferença tangencia a reta orçamentária: o gradiente ∇<i>U</i> fica paralelo ao vetor de preços <i>p</i>, isto é, ∇<i>U</i> = λ<i>p</i>. O multiplicador λ diz quanto a utilidade máxima aumenta com um real a mais de renda.</p>
+    <p class="note" data-l="en">At the optimum the indifference curve is tangent to the budget line: the gradient ∇<i>U</i> is parallel to the price vector <i>p</i>, that is, ∇<i>U</i> = λ<i>p</i>. The multiplier λ tells how much the maximal utility grows with one more unit of income.</p>
+  </div>
+
+  <h3><span data-l="pt">Como foram as aulas</span><span data-l="en">How the classes ran</span></h3>
+  <p data-l="pt">Foram 45 aulas de 100 minutos, combinando apresentações de slides e explicações na lousa. Ao longo do semestre houve seis provinhas, um jogo em equipes (ABAKA), três provas e uma prova substitutiva. O curso segue o livro de Simon e Blume e os guias resumidos do Prof. Marcos Alexandrino.</p>
+  <p data-l="en">There were 45 lectures of 100 minutes each, combining slide presentations and explanations on the blackboard. Over the semester there were six short quizzes, a team game (ABAKA), three exams and a make-up exam. The course follows the book by Simon and Blume and the lecture guides of Prof. Marcos Alexandrino.</p>
+
+  <!-- ================================================= 2. CONTEÚDO -->
+  <h2 id="conteudo"><span data-l="pt">Conteúdo</span><span data-l="en">Contents</span></h2>
+  <p class="note" data-l="pt">Clique em um bloco para ver os tópicos, os exemplos de economia e as figuras.</p>
+  <p class="note" data-l="en">Click a part to see its topics, the economics examples and the figures.</p>
+
+  <div class="block">
+    <h3 class="bh"><button class="btitle" type="button" aria-expanded="false"><span class="tw" aria-hidden="true">+</span><span class="btxt"><span class="when"><span data-l="pt">Bloco 1 · Aulas 1–13 · agosto</span><span data-l="en">Part 1 · Lectures 1–13 · August</span></span><span class="bname"><span data-l="pt">Vetores, álgebra linear e a geometria de ℝ<sup><i>n</i></sup></span><span data-l="en">Vectors, linear algebra and the geometry of ℝ<sup><i>n</i></sup></span></span></span></button></h3>
+    <div class="bbody">
+      <svg class="bicon" data-icon="1" viewBox="0 0 140 100" aria-hidden="true"></svg>
+      <p data-l="pt">Vetores, produto escalar, retas e planos. Sistemas lineares, eliminação de Gauss, matrizes, determinantes e aplicações lineares. Sequências e limites em ℝ<sup><i>m</i></sup>, conjuntos abertos e fechados, aplicações contínuas.</p>
+      <p data-l="en">Vectors, the dot product, lines and planes. Linear systems, Gaussian elimination, matrices, determinants and linear maps. Sequences and limits in ℝ<sup><i>m</i></sup>, open and closed sets, continuous maps.</p>
+      <p class="econ" data-l="pt"><b>Economia:</b> cestas de bens e preços como vetores; o conjunto orçamentário <i>p</i>·<i>x</i> ≤ <i>R</i>; juros compostos e séries geométricas; o modelo da teia de aranha.</p>
+      <p class="econ" data-l="en"><b>Economics:</b> bundles of goods and prices as vectors; the budget set <i>p</i>·<i>x</i> ≤ <i>R</i>; compound interest and geometric series; the cobweb model.</p>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3 class="bh"><button class="btitle" type="button" aria-expanded="false"><span class="tw" aria-hidden="true">+</span><span class="btxt"><span class="when"><span data-l="pt">Bloco 2 · Aulas 16–24 · setembro e outubro</span><span data-l="en">Part 2 · Lectures 16–24 · September and October</span></span><span class="bname"><span data-l="pt">Funções de várias variáveis e suas derivadas</span><span data-l="en">Functions of several variables and their derivatives</span></span></span></button></h3>
+    <div class="bbody">
+      <svg class="bicon" data-icon="2" viewBox="0 0 140 100" aria-hidden="true"></svg>
+      <p data-l="pt">Funções, curvas e superfícies; curvas de nível. Derivadas parciais, plano tangente e diferenciabilidade. Regra da cadeia. Derivada direcional e gradiente.</p>
+      <p data-l="en">Functions, curves and surfaces; level curves. Partial derivatives, the tangent plane and differentiability. The chain rule. Directional derivatives and the gradient.</p>
+      <p class="econ" data-l="pt"><b>Economia:</b> funções de produção e de utilidade (Cobb–Douglas); isoquantas e curvas de indiferença; produto e utilidade marginais; taxa marginal de substituição.</p>
+      <p class="econ" data-l="en"><b>Economics:</b> production and utility functions (Cobb–Douglas); isoquants and indifference curves; marginal product and marginal utility; the marginal rate of substitution.</p>
+
+      <div class="ifig" id="figLev">
+        <p class="ifig-title"><span data-l="pt">Curvas de nível e gradiente</span><span data-l="en">Level curves and the gradient</span></p>
+        <p class="ifig-sub" data-l="pt"><i>f</i>(<i>x</i>, <i>y</i>) = <i>x</i><sup><i>a</i></sup><i>y</i><sup>1−<i>a</i></sup>. Arraste o ponto: o gradiente é sempre perpendicular à curva de nível que passa por ele.</p>
+        <p class="ifig-sub" data-l="en"><i>f</i>(<i>x</i>, <i>y</i>) = <i>x</i><sup><i>a</i></sup><i>y</i><sup>1−<i>a</i></sup>. Drag the point: the gradient is always perpendicular to the level curve through it.</p>
+        <div class="ifig-grid">
+          <svg viewBox="0 0 440 430" role="img" aria-labelledby="figLev-t"><title id="figLev-t">Level curves of a Cobb–Douglas function and its gradient</title></svg>
+          <div>
+            <div class="ctl"><label><span><span data-l="pt">expoente</span><span data-l="en">exponent</span> <i>a</i></span><output id="lev-a-v"></output></label><input type="range" id="lev-a" min="0.2" max="0.8" step="0.05" value="0.5"></div>
+            <dl class="read">
+              <dt>(<i>x</i>, <i>y</i>)</dt><dd id="lev-P"></dd>
+              <dt><i>f</i>(<i>x</i>, <i>y</i>)</dt><dd id="lev-f"></dd>
+              <dt><i>f<sub>x</sub></i></dt><dd id="lev-fx"></dd>
+              <dt><i>f<sub>y</sub></i></dt><dd id="lev-fy"></dd>
+              <dt><span data-l="pt">TMS</span><span data-l="en">MRS</span> = <i>f<sub>x</sub></i>/<i>f<sub>y</sub></i></dt><dd id="lev-tms"></dd>
+            </dl>
+            <div class="status" data-l="pt">A reta tracejada é a tangente à curva de nível; sua inclinação é −TMS. A seta é ∇<i>f</i>, a direção em que <i>f</i> cresce mais rápido.</div>
+            <div class="status" data-l="en">The dashed line is tangent to the level curve; its slope is −MRS. The arrow is ∇<i>f</i>, the direction in which <i>f</i> grows fastest.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3 class="bh"><button class="btitle" type="button" aria-expanded="false"><span class="tw" aria-hidden="true">+</span><span class="btxt"><span class="when"><span data-l="pt">Bloco 3 · Aulas 26–32 · outubro</span><span data-l="en">Part 3 · Lectures 26–32 · October</span></span><span class="bname"><span data-l="pt">Máximos e mínimos sem restrições</span><span data-l="en">Unconstrained maxima and minima</span></span></span></button></h3>
+    <div class="bbody">
+      <svg class="bicon" data-icon="3" viewBox="0 0 140 100" aria-hidden="true"></svg>
+      <p data-l="pt">Pontos críticos. Matriz Hessiana. Polinômio de Taylor de grau 2 e o teste da segunda derivada. Máximos e mínimos globais.</p>
+      <p data-l="en">Critical points. The Hessian matrix. The Taylor polynomial of degree 2 and the second derivative test. Global maxima and minima.</p>
+      <p class="econ" data-l="pt"><b>Economia:</b> maximização do lucro da firma.</p>
+      <p class="econ" data-l="en"><b>Economics:</b> profit maximization by a firm.</p>
+
+      <div class="ifig" id="figSurf">
+        <p class="ifig-title"><span data-l="pt">Máximos, mínimos e pontos de sela numa superfície</span><span data-l="en">Maxima, minima and saddle points on a surface</span></p>
+        <p class="ifig-sub" data-l="pt">O gráfico de <i>f</i>(<i>x</i>, <i>y</i>) = <i>x</i><sup>3</sup> + 3<i>xy</i><sup>2</sup> − 3<i>x</i> tem um máximo local, um mínimo local e dois pontos de sela. Arraste o ponto preto sobre a superfície. Arraste o fundo para girar em qualquer direção e use o zoom para ver o plano tangente de perto: com zoom, a vista se centra no ponto.</p>
+        <p class="ifig-sub" data-l="en">The graph of <i>f</i>(<i>x</i>, <i>y</i>) = <i>x</i><sup>3</sup> + 3<i>xy</i><sup>2</sup> − 3<i>x</i> has a local maximum, a local minimum and two saddle points. Drag the black point over the surface. Drag the background to rotate in any direction and use the zoom to see the tangent plane up close: when zoomed, the view centres on the point.</p>
+        <div class="ifig-grid">
+          <div class="surfwrap"><svg viewBox="0 0 480 372" role="img" aria-labelledby="figSurf-t"><title id="figSurf-t">Surface z = f(x, y) with its critical points, tangent plane and gradient</title></svg></div>
+          <div>
+            <div class="ctl"><label><span><span data-l="pt">girar</span><span data-l="en">rotate</span></span><output id="surf-phi-v"></output></label><input type="range" id="surf-phi" min="-180" max="180" step="1" value="45"></div>
+            <div class="ctl"><label><span><span data-l="pt">inclinar</span><span data-l="en">tilt</span></span><output id="surf-el-v"></output></label><input type="range" id="surf-el" min="-80" max="89" step="1" value="42"></div>
+            <div class="ctl"><label><span>zoom</span><output id="surf-zoom-v"></output></label><input type="range" id="surf-zoom" min="0.7" max="5" step="0.1" value="1"></div>
+            <div class="btnrow">
+              <button class="btn" type="button" data-go="in" aria-label="zoom in">+</button>
+              <button class="btn" type="button" data-go="out" aria-label="zoom out">−</button>
+              <button class="btn" type="button" data-go="reset"><span data-l="pt">Vista inicial</span><span data-l="en">Reset view</span></button>
+            </div>
+            <div class="btnrow">
+              <button class="btn" type="button" data-go="max"><span data-l="pt">Máximo</span><span data-l="en">Maximum</span></button>
+              <button class="btn" type="button" data-go="min"><span data-l="pt">Mínimo</span><span data-l="en">Minimum</span></button>
+              <button class="btn" type="button" data-go="sad"><span data-l="pt">Sela</span><span data-l="en">Saddle</span></button>
+              <button class="btn" type="button" data-go="any"><span data-l="pt">Outro ponto</span><span data-l="en">Another point</span></button>
+            </div>
+            <div class="chk">
+              <label><input type="checkbox" id="surf-plane" checked> <span data-l="pt">plano tangente</span><span data-l="en">tangent plane</span></label>
+              <label><input type="checkbox" id="surf-grad" checked> <span data-l="pt">gradiente</span><span data-l="en">gradient</span></label>
+            </div>
+            <dl class="read">
+              <dt>(<i>x</i>, <i>y</i>)</dt><dd id="surf-P"></dd>
+              <dt><i>f</i>(<i>x</i>, <i>y</i>)</dt><dd id="surf-f"></dd>
+              <dt>∇<i>f</i> = (<i>f<sub>x</sub></i>, <i>f<sub>y</sub></i>)</dt><dd id="surf-g"></dd>
+              <dt><span data-l="pt">Hessiana</span><span data-l="en">Hessian</span> <i>H</i></dt><dd id="surf-H"></dd>
+              <dt>det <i>H</i> = <i>f<sub>xx</sub>f<sub>yy</sub></i> − <i>f<sub>xy</sub></i><sup>2</sup></dt><dd id="surf-det"></dd>
+            </dl>
+            <div class="status" id="surf-status"></div>
+          </div>
+        </div>
+        <p class="note" data-l="pt">O gradiente ∇<i>f</i> = (<i>f<sub>x</sub></i>, <i>f<sub>y</sub></i>) é um vetor do plano (<i>x</i>, <i>y</i>): é a seta preta no chão, embaixo do ponto. A outra seta preta, que sai do ponto, é a mesma direção levada ao plano tangente: a subida mais íngreme. Num ponto crítico as duas somem, porque ∇<i>f</i> = 0.</p>
+        <p class="note" data-l="en">The gradient ∇<i>f</i> = (<i>f<sub>x</sub></i>, <i>f<sub>y</sub></i>) is a vector in the (<i>x</i>, <i>y</i>) plane: it is the black arrow on the floor, below the point. The other black arrow, starting at the point, is the same direction lifted to the tangent plane: the steepest ascent. At a critical point both vanish, because ∇<i>f</i> = 0.</p>
+        <div class="crit-test" data-l="pt"><b>Teste da segunda derivada.</b> Num ponto crítico (∇<i>f</i> = 0, plano tangente horizontal):
+          <ul>
+            <li>det <i>H</i> &gt; 0 e <i>f<sub>xx</sub></i> &gt; 0: mínimo local;</li>
+            <li>det <i>H</i> &gt; 0 e <i>f<sub>xx</sub></i> &lt; 0: máximo local;</li>
+            <li>det <i>H</i> &lt; 0: ponto de sela;</li>
+            <li>det <i>H</i> = 0: o teste não decide.</li>
+          </ul></div>
+        <div class="crit-test" data-l="en"><b>Second derivative test.</b> At a critical point (∇<i>f</i> = 0, horizontal tangent plane):
+          <ul>
+            <li>det <i>H</i> &gt; 0 and <i>f<sub>xx</sub></i> &gt; 0: local minimum;</li>
+            <li>det <i>H</i> &gt; 0 and <i>f<sub>xx</sub></i> &lt; 0: local maximum;</li>
+            <li>det <i>H</i> &lt; 0: saddle point;</li>
+            <li>det <i>H</i> = 0: the test is inconclusive.</li>
+          </ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3 class="bh"><button class="btitle" type="button" aria-expanded="false"><span class="tw" aria-hidden="true">+</span><span class="btxt"><span class="when"><span data-l="pt">Bloco 4 · Aulas 35–39 · novembro</span><span data-l="en">Part 4 · Lectures 35–39 · November</span></span><span class="bname"><span data-l="pt">Teorema da função implícita e teorema da função inversa</span><span data-l="en">The implicit and inverse function theorems</span></span></span></button></h3>
+    <div class="bbody">
+      <svg class="bicon" data-icon="4" viewBox="0 0 140 100" aria-hidden="true"></svg>
+      <p data-l="pt">Uma equação e duas variáveis; mais variáveis; sistemas de equações; o caso geral. Teorema da função inversa.</p>
+      <p data-l="en">One equation in two variables; more variables; systems of equations; the general case. The inverse function theorem.</p>
+      <p class="econ" data-l="pt"><b>Economia:</b> estática comparativa. No mercado de café, como o preço e a quantidade de equilíbrio reagem à renda, ao custo e a um imposto, conhecendo só os sinais das derivadas da oferta e da demanda; o modelo IS–LM.</p>
+      <p class="econ" data-l="en"><b>Economics:</b> comparative statics. In the coffee market, how the equilibrium price and quantity react to income, costs and a tax, knowing only the signs of the derivatives of supply and demand; the IS–LM model.</p>
+
+      <div class="ifig" id="figTFI">
+        <p class="ifig-title"><span data-l="pt">Quando uma equação define uma função?</span><span data-l="en">When does an equation define a function?</span></p>
+        <p class="ifig-sub" data-l="pt">A curva é <i>F</i>(<i>x</i>, <i>y</i>) = <i>y</i><sup>3</sup> − <i>c</i>·<i>y</i> − <i>x</i> = 0. Arraste o ponto ao longo dela e mude <i>c</i>.</p>
+        <p class="ifig-sub" data-l="en">The curve is <i>F</i>(<i>x</i>, <i>y</i>) = <i>y</i><sup>3</sup> − <i>c</i>·<i>y</i> − <i>x</i> = 0. Drag the point along it and change <i>c</i>.</p>
+        <div class="ifig-grid">
+          <svg viewBox="0 0 480 340" role="img" aria-labelledby="figTFI-t"><title id="figTFI-t">A curve F(x, y) = 0 and the implicit function theorem</title></svg>
+          <div>
+            <div class="ctl"><label><span><span data-l="pt">parâmetro</span><span data-l="en">parameter</span> <i>c</i></span><output id="tfi-c-v"></output></label><input type="range" id="tfi-c" min="-1" max="2" step="0.1" value="1"></div>
+            <div class="ctl"><label><span><span data-l="pt">ponto na curva</span><span data-l="en">point on the curve</span>, <i>y</i><sub>0</sub></span><output id="tfi-y-v"></output></label><input type="range" id="tfi-y" min="-1.7" max="1.7" step="0.01" value="1.2"></div>
+            <dl class="read">
+              <dt>(<i>x</i><sub>0</sub>, <i>y</i><sub>0</sub>)</dt><dd id="tfi-P"></dd>
+              <dt><i>F<sub>x</sub></i></dt><dd id="tfi-Fx"></dd>
+              <dt><i>F<sub>y</sub></i></dt><dd id="tfi-Fy"></dd>
+              <dt><i>y</i>′(<i>x</i><sub>0</sub>) = −<i>F<sub>x</sub></i>/<i>F<sub>y</sub></i></dt><dd id="tfi-d"></dd>
+            </dl>
+            <div class="status" id="tfi-status"></div>
+          </div>
+        </div>
+        <p class="note" data-l="pt">Em estática comparativa, <i>F</i> = 0 é a condição de equilíbrio, <i>x</i> é o parâmetro (renda, imposto) e <i>y</i> é a variável de equilíbrio (preço). O teorema dá a derivada <i>y</i>′(<i>x</i>) sem resolver a equação.</p>
+        <p class="note" data-l="en">In comparative statics, <i>F</i> = 0 is the equilibrium condition, <i>x</i> is the parameter (income, a tax) and <i>y</i> is the equilibrium variable (the price). The theorem gives the derivative <i>y</i>′(<i>x</i>) without solving the equation.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3 class="bh"><button class="btitle" type="button" aria-expanded="false"><span class="tw" aria-hidden="true">+</span><span class="btxt"><span class="when"><span data-l="pt">Bloco 5 · Aulas 34 e 40–42 · novembro</span><span data-l="en">Part 5 · Lectures 34 and 40–42 · November</span></span><span class="bname"><span data-l="pt">Otimização com restrições: multiplicadores de Lagrange</span><span data-l="en">Constrained optimization: Lagrange multipliers</span></span></span></button></h3>
+    <div class="bbody">
+      <svg class="bicon" data-icon="5" viewBox="0 0 140 100" aria-hidden="true"></svg>
+      <p data-l="pt">Duas variáveis e uma restrição; várias variáveis; várias restrições de igualdade; máximos e mínimos globais em conjuntos dados por desigualdades.</p>
+      <p data-l="en">Two variables and one constraint; several variables; several equality constraints; global maxima and minima on sets given by inequalities.</p>
+      <p class="econ" data-l="pt"><b>Economia:</b> o problema do consumidor e a minimização de custo da firma; o sentido do multiplicador, λ = <i>V</i>′(<i>R</i>). Veja a <a href="#figLag">figura do problema do consumidor</a> no início da página.</p>
+      <p class="econ" data-l="en"><b>Economics:</b> the consumer's problem and cost minimization by a firm; the meaning of the multiplier, λ = <i>V</i>′(<i>R</i>). See the <a href="#figLag">consumer's problem figure</a> at the top of the page.</p>
+    </div>
+  </div>
+
+  <!-- ================================================= 3. GUIAS -->
+  <h2 id="guias"><span data-l="pt">Guias das aulas</span><span data-l="en">Lecture guides</span></h2>
+  <p data-l="pt">Os guias são os slides das aulas, uma página por slide.</p>
+  <p data-l="en">The guides are the lecture slides, one page per slide (in Portuguese).</p>
+  <p><a class="biglink" href="pdf/MAT0147-material-completo.pdf"><span data-l="pt">Material completo num único PDF (14 MB)</span><span data-l="en">All materials in a single PDF (14 MB)</span></a></p>
+  <p class="note" data-l="pt">O PDF único reúne os guias, as provinhas, o jogo, os simulados, as provas e as listas, só com os enunciados.</p>
+  <p class="note" data-l="en">The single PDF gathers the guides, quizzes, the game, mock exams, exams and problem sets, statements only.</p>
+  <div id="guides"></div>
+
+  <!-- ================================================= 4. LISTAS -->
+  <h2 id="listas"><span data-l="pt">Listas de exercícios</span><span data-l="en">Problem sets</span></h2>
+  <ul class="mlist" id="lists"></ul>
+
+  <!-- ================================================= 5. PROVAS -->
+  <h2 id="provas"><span data-l="pt">Provas e simulados</span><span data-l="en">Exams and mock exams</span></h2>
+  <p data-l="pt">Cada prova teve quatro variantes parecidas; aqui está a variante A.</p>
+  <p data-l="en">Each exam had four similar versions; version A is given here.</p>
+  <ul class="mlist" id="exams"></ul>
+  <h3><span data-l="pt">Provinhas e jogo</span><span data-l="en">Quizzes and the game</span></h3>
+  <ul class="mlist" id="quizzes"></ul>
+
+  <!-- ================================================= 6. BIBLIOGRAFIA -->
+  <h2 id="bibliografia"><span data-l="pt">Bibliografia</span><span data-l="en">Bibliography</span></h2>
+  <ul class="refs">
+    <li>C. P. Simon, L. Blume, <em>Mathematics for Economists</em>, W. W. Norton, 1994. <span class="note"><span data-l="pt">Livro principal do curso.</span><span data-l="en">Main textbook of the course.</span></span></li>
+    <li>H. L. Guidorizzi, <em>Um Curso de Cálculo</em>, vol. 2, LTC.</li>
+    <li>J. Stewart, <em>Cálculo</em>, vol. 2, Cengage.</li>
+    <li>K. Sydsæter, P. J. Hammond, A. Strøm, <em>Essential Mathematics for Economic Analysis</em>, Pearson, 2012.</li>
+    <li>A. Chiang, K. Wainwright, <em>Matemática para Economistas</em>, GEN LTC, 2006.</li>
+  </ul>
+  <h3><span data-l="pt">Edições anteriores do curso</span><span data-l="en">Previous editions of the course</span></h3>
+  <p data-l="pt">Prof. Marcos Alexandrino (2024): <a href="https://www.ime.usp.br/~malex/24-2-Calc2-FEA-MAT0147.html" target="_blank" rel="noopener">guias resumidos e provas</a> · Profa. Leila: <a href="https://www.ime.usp.br/~leila/MAT0147.htm" target="_blank" rel="noopener">listas de exercícios e provas resolvidas</a></p>
+  <p data-l="en">Prof. Marcos Alexandrino (2024): <a href="https://www.ime.usp.br/~malex/24-2-Calc2-FEA-MAT0147.html" target="_blank" rel="noopener">lecture guides and exams</a> · Prof. Leila: <a href="https://www.ime.usp.br/~leila/MAT0147.htm" target="_blank" rel="noopener">problem sets and solved exams</a></p>
+  <h3><span data-l="pt">Para explorar</span><span data-l="en">To explore</span></h3>
+  <p data-l="pt"><a href="https://www.econgraphs.org/" target="_blank" rel="noopener">EconGraphs</a>, gráficos interativos de economia · <a href="https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/" target="_blank" rel="noopener">MIT OpenCourseWare 18.02SC</a>, vídeo-aulas de cálculo de várias variáveis · <a href="https://www.khanacademy.org/math/multivariable-calculus" target="_blank" rel="noopener">Khan Academy</a>, cálculo multivariável</p>
+  <p data-l="en"><a href="https://www.econgraphs.org/" target="_blank" rel="noopener">EconGraphs</a>, interactive economics graphs · <a href="https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/" target="_blank" rel="noopener">MIT OpenCourseWare 18.02SC</a>, video lectures on multivariable calculus · <a href="https://www.khanacademy.org/math/multivariable-calculus" target="_blank" rel="noopener">Khan Academy</a>, multivariable calculus</p>
+
+  <!-- ================================================= 7. A TURMA -->
+  <h2 id="turma"><span data-l="pt">A turma</span><span data-l="en">The class</span></h2>
+  <p data-l="pt">Nas aulas de novembro a turma respondeu a perguntas ao vivo, de forma anônima: perguntas de matemática e de economia, e também sobre o próprio curso. O PDF abaixo reúne os resumos dessas respostas, sempre da turma como um todo.</p>
+  <p data-l="en">In the November lectures the class answered live questions anonymously: on mathematics and economics, and also on the course itself. The PDF below gathers the summaries of these answers, always for the class as a whole (in Portuguese).</p>
+  <p><a class="biglink" href="pdf/Respostas-da-turma.pdf"><span data-l="pt">Respostas da turma, Aulas 38–42 (PDF)</span><span data-l="en">Answers of the class, Lectures 38–42 (PDF)</span></a></p>
+  <p class="note" data-l="pt">A pesquisa de fim de curso, também anônima, fecha em 09/12/2026. Os resultados agregados entram aqui depois.</p>
+  <p class="note" data-l="en">The end-of-course survey, also anonymous, closes on 9 December 2026. Aggregated results will be added here afterwards.</p>
+
+  <figure class="quote">
+    <svg viewBox="0 0 120 110" aria-hidden="true">
+      <path class="steam" d="M44 32c-7-8 7-13 0-22M60 32c-7-8 7-13 0-22M76 32c-7-8 7-13 0-22"/>
+      <path class="cup" d="M28 42h64v20a32 30 0 0 1-64 0z"/>
+      <path class="cuph" d="M92 48h7a11 11 0 0 1 0 22h-9"/>
+      <ellipse class="cup" cx="60" cy="99" rx="44" ry="6"/>
+    </svg>
+    <div>
+      <p class="q-ask" data-l="pt">“Daqui a 5 anos, num café, um amigo pergunta: e aquele curso de Cálculo 2, como foi? O que você conta?”</p>
+      <p class="q-ask" data-l="en">“Five years from now, in a café, a friend asks: and that Calculus 2 course, how was it? What do you tell?”</p>
+      <blockquote data-l="pt">Muito desafiador, porém muito interessante. Antes do curso não acreditava ser possível fazer as diversas coisas que a professora mostrou com matemática. Em alguns momentos parecia mágica.</blockquote>
+      <blockquote data-l="en">Very challenging, but very interesting. Before the course I did not believe it was possible to do the many things the professor showed with mathematics. At some moments it felt like magic.</blockquote>
+      <figcaption data-l="pt">Resposta anônima de estudante da turma, Aula 42</figcaption>
+      <figcaption data-l="en">Anonymous answer from a student of the class, Lecture 42 (translated)</figcaption>
+    </div>
+  </figure>
+  <h3><span data-l="pt">Conselhos para os próximos alunos de Cálculo II</span><span data-l="en">Advice for the next Calculus II students</span></h3>
+  <p class="note" data-l="pt">Escritos pelos próprios estudantes, na Aula 42.</p>
+  <p class="note" data-l="en">Written by the students themselves, in Lecture 42 (translated).</p>
+  <ul class="advice" data-l="pt">
+    <li>Aprender Cálculo 1.</li>
+    <li>Faça as listinhas acompanhando as aulas, preste atenção nos exemplos, faça o simulado com atenção e leve as provinhas a sério.</li>
+    <li>1) Saber calcular derivadas de cabeça. 2) Entender intuitivamente o que é um gradiente, porque é o conceito mais importante do curso.</li>
+    <li>Use Khan Academy para estudar.</li>
+  </ul>
+  <ul class="advice" data-l="en">
+    <li>Learn Calculus 1.</li>
+    <li>Do the problem sets as the lectures go, pay attention to the examples, take the mock exam carefully and take the quizzes seriously.</li>
+    <li>1) Be able to compute derivatives in your head. 2) Understand intuitively what a gradient is, because it is the most important concept of the course.</li>
+    <li>Use Khan Academy to study.</li>
+  </ul>
+
+  <figure class="cloud">
+    <svg viewBox="0 0 760 290" role="img" aria-labelledby="cloud-t"><title id="cloud-t">Nuvem de palavras: aprendi muito</title>
+      <text class="c-a c-big" x="368" y="158">aprendi muito</text>
+      <text class="c-w c-mid" x="349" y="194">muito produtivo</text>
+      <text class="c-i" x="399" y="32">aplicadas à economia</text>
+      <text class="c-a" x="230" y="53">interessante e produtivo</text>
+      <text class="c-a" x="379" y="59">interessante</text>
+      <text class="c-m" x="545" y="53">alguns conteúdos confusos</text>
+      <text class="c-w" x="384" y="78">confuso</text>
+      <text class="c-a" x="496" y="74">divertido, trabalhoso</text>
+      <text class="c-i" x="267" y="87">conteúdo aplicado</text>
+      <text class="c-w" x="453" y="96">aumentou meu repertório</text>
+      <text class="c-w" x="104" y="103">interessante, teórico, difícil</text>
+      <text class="c-m" x="238" y="108">cansativo</text>
+      <text class="c-i" x="320" y="108">aplicado</text>
+      <text class="c-w" x="104" y="126">teórico</text>
+      <text class="c-w" x="671" y="124">teórico e aplicado</text>
+      <text class="c-a" x="681" y="149">relativamente claro</text>
+      <text class="c-w" x="114" y="166">práticas</text>
+      <text class="c-w" x="166" y="179">fácil</text>
+      <text class="c-w" x="510" y="177">boas</text>
+      <text class="c-m" x="556" y="182">difícil</text>
+      <text class="c-a" x="607" y="175">prático</text>
+      <text class="c-a" x="508" y="198">claro</text>
+      <text class="c-i" x="583" y="201">importantes</text>
+      <text class="c-i" x="82" y="195">professora didática</text>
+      <text class="c-a" x="215" y="216">bem aplicado à economia</text>
+      <text class="c-a" x="372" y="216">aplicáveis</text>
+      <text class="c-i" x="488" y="220">boas avaliações</text>
+      <text class="c-w" x="344" y="234">cativante</text>
+      <text class="c-w" x="194" y="246">interessante, claro, produtivo</text>
+      <text class="c-a" x="415" y="252">curso interessante</text>
+      <text class="c-w" x="580" y="249">professora compreensiva</text>
+      <text class="c-a" x="474" y="274">perdi o medo de cálculo</text>
+    </svg>
+    <figcaption data-l="pt">“Como foram as aulas de Cálculo 2 ao longo do semestre?” (até 5 palavras). Respostas anônimas da turma, Aula 41; quanto maior a expressão, mais vezes ela foi escrita.</figcaption>
+    <figcaption data-l="en">“How were the Calculus 2 classes over the semester?” (up to 5 words). Anonymous answers of the class, Lecture 41, in Portuguese; the larger the phrase, the more often it was written. <i>Aprendi muito</i> means “I learned a lot”.</figcaption>
+  </figure>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© Yulia Petrova · <span data-i18n="footer.updated">Last updated</span> 12/2026</span>
+    <a href="https://github.com/yulia-petrova/yulia-petrova.github.io" data-i18n="footer.source">Site source on GitHub</a>
+  </div>
+</footer>
+
+<script src="mat0147.js"></script>
+</body>
+</html>
