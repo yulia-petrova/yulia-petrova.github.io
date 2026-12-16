@@ -283,3 +283,10 @@ footer.site{
 }
 footer.site .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 footer.site a{color:var(--muted)}
+
+/* supervision table: project title + poster link */
+.supproj{display:block;margin-top:.2rem;color:var(--muted);font-size:.88rem;font-style:italic}
+.postbtn{display:inline-block;margin-top:.35rem;padding:.15rem .6rem;border-radius:99px;
+  background:var(--accent-soft);color:var(--accent);font-size:.8rem;font-weight:600;text-decoration:none}
+.postbtn:hover{background:var(--accent);color:var(--accent-ink)}
+.supaward{display:block;margin-top:.25rem;color:var(--accent);font-size:.88rem;font-weight:600}
