@@ -45,7 +45,10 @@
     document.documentElement.lang = window.LANG === 'en' ? 'en' : (window.LANG === 'pt' ? 'pt-BR' : 'ru');
     var nodes = document.querySelectorAll('[data-i18n]');
     for (var i=0;i<nodes.length;i++){
-      nodes[i].innerHTML = t(nodes[i].getAttribute('data-i18n'));
+      // keep the HTML's own text as a fallback when a key has no translation
+      if (!nodes[i].hasAttribute('data-i18n-orig')) nodes[i].setAttribute('data-i18n-orig', nodes[i].innerHTML);
+      var k = nodes[i].getAttribute('data-i18n'), v = t(k);
+      nodes[i].innerHTML = (v === k) ? nodes[i].getAttribute('data-i18n-orig') : v;
     }
     var btns = document.querySelectorAll('.langs button');
     for (var j=0;j<btns.length;j++){
