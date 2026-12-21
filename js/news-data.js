@@ -1,6 +1,10 @@
 // Homepage news items — newest first. m: month 1-12, or 0 for "year only".
 // To add news: copy one line, edit, done. Each item has en / pt / ru text (HTML allowed).
 const NEWS = [
+ {y:2026,m:12,
+  en:'My undergraduate research student <b>Caio Furtado</b> received an <b>Honourable Mention</b> at the international stage of SIICUSP 2026 (USP International Symposium of Undergraduate Research) — see his <a href="https://caio-furtado.github.io/siicusp/en.html" target="_blank" rel="noopener">poster page</a>. Congratulations!',
+  pt:'Meu aluno de iniciação científica <b>Caio Furtado</b> recebeu <b>Menção Honrosa</b> na etapa internacional do SIICUSP 2026 (Simpósio Internacional de Iniciação Científica e Tecnológica da USP) — veja a <a href="https://caio-furtado.github.io/siicusp/en.html" target="_blank" rel="noopener">página do pôster</a>. Parabéns!',
+  ru:'Мой студент <b>Кайо Фуртадо</b> (Caio Furtado) получил <b>почётный отзыв</b> (Menção Honrosa) на международном этапе SIICUSP 2026 — симпозиума студенческих научных работ Университета Сан-Паулу; см. <a href="https://caio-furtado.github.io/siicusp/en.html" target="_blank" rel="noopener">страницу постера</a>. Поздравляем!'},
  {y:2026,m:10,
   en:'Awarded the <b>FAPESP Regular Research Grant</b> 2026/07916-0 (2026–2029), <em>Wave propagation in conservation laws and reaction–convection–diffusion equations</em>, with scholarships for IME-USP students.',
   pt:'Contemplada com o <b>Auxílio à Pesquisa Regular FAPESP</b> 2026/07916-0 (2026–2029), <em>Propagação de ondas em leis de conservação e equações de reação–convecção–difusão</em>, com bolsas para estudantes do IME-USP.',
