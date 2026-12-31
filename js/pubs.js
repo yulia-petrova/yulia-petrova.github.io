@@ -88,8 +88,7 @@
     if (!host) return;
     host.innerHTML = '';
 
-    // journal articles, filterable, grouped by year
-    host.appendChild(el('h2', null, t('pubs.journal')));
+    // topic filter: applies to every section below
     var filters = el('div','filters');
     ['all','porous','conslaws','smallball'].forEach(function(tp){
       var b = el('button', null, tp === 'all' ? t('pubs.all') : t('pubs.topic.' + tp));
@@ -99,7 +98,18 @@
     });
     host.appendChild(filters);
 
-    var shown = PUBS.filter(function(p){ return activeTopic === 'all' || p.topic === activeTopic; });
+    function inTopic(p){ return activeTopic === 'all' || p.topic === activeTopic; }
+
+    // preprints: newest work, above the journal articles
+    var pre = (typeof PREPRINTS !== 'undefined' ? PREPRINTS : []).filter(inTopic);
+    if (pre.length){
+      host.appendChild(el('h2', null, t('pubs.preprints')));
+      pre.forEach(function(p){ host.appendChild(pubCard(p)); });
+    }
+
+    // journal articles, grouped by year
+    host.appendChild(el('h2', null, t('pubs.journal')));
+    var shown = PUBS.filter(inTopic);
     shown.sort(function(a,b){ return (b.year||0) - (a.year||0); });
     var lastYear = null;
     shown.forEach(function(p){

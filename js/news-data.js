@@ -2,6 +2,10 @@
 // To add news: copy one line, edit, done. Each item has en / pt / ru text (HTML allowed).
 const NEWS = [
  {y:2026,m:12,
+  en:'New preprint with Sergey Tikhomirov and Yalchin Efendiev, <em>A graphon model of gravitational fingering: well-posedness and infinite propagating terraces</em>, is on arXiv: <a href="https://arxiv.org/abs/2612.48672" target="_blank" rel="noopener">arXiv:2612.48672</a> — see <a href="publications.html">Publications</a>.',
+  pt:'Novo preprint com Sergey Tikhomirov e Yalchin Efendiev, <em>A graphon model of gravitational fingering: well-posedness and infinite propagating terraces</em>, disponível no arXiv: <a href="https://arxiv.org/abs/2612.48672" target="_blank" rel="noopener">arXiv:2612.48672</a> — veja <a href="publications.html">Publicações</a>.',
+  ru:'Новый препринт с Сергеем Тихомировым и Ялчином Эфендиевым <em>A graphon model of gravitational fingering: well-posedness and infinite propagating terraces</em> выложен на arXiv: <a href="https://arxiv.org/abs/2612.48672" target="_blank" rel="noopener">arXiv:2612.48672</a> — см. <a href="publications.html">Публикации</a>.'},
+ {y:2026,m:12,
   en:'My undergraduate research student <b>Caio Furtado</b> received an <b>Honourable Mention</b> at the international stage of SIICUSP 2026 (USP International Symposium of Undergraduate Research) — see his <a href="https://caio-furtado.github.io/siicusp/en.html" target="_blank" rel="noopener">poster page</a>. Congratulations!',
   pt:'Meu aluno de iniciação científica <b>Caio Furtado</b> recebeu <b>Menção Honrosa</b> na etapa internacional do SIICUSP 2026 (Simpósio Internacional de Iniciação Científica e Tecnológica da USP) — veja a <a href="https://caio-furtado.github.io/siicusp/en.html" target="_blank" rel="noopener">página do pôster</a>. Parabéns!',
   ru:'Мой студент <b>Кайо Фуртадо</b> (Caio Furtado) получил <b>почётный отзыв</b> (Menção Honrosa) на международном этапе SIICUSP 2026 — симпозиума студенческих научных работ Университета Сан-Паулу; см. <a href="https://caio-furtado.github.io/siicusp/en.html" target="_blank" rel="noopener">страницу постера</a>. Поздравляем!'},

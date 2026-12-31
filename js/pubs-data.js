@@ -1,4 +1,30 @@
 // Publications — generated from the old site's abstracts + September 2026 CV
+
+// Preprints — shown in their own section above the journal articles.
+// When a preprint is published: move its entry into PUBS (set venue, doi, type "journal",
+// switch the BibTeX to @article) and delete it here.
+const PREPRINTS = [
+ {
+  "id": "2026_graphon",
+  "title": "A graphon model of gravitational fingering: well-posedness and infinite propagating terraces",
+  "authors": [
+   "Yulia Petrova",
+   "Sergey Tikhomirov",
+   "Yalchin Efendiev"
+  ],
+  "year": 2026,
+  "venue": "Preprint, arXiv:2612.48672, 2026",
+  "type": "preprint",
+  "topic": "porous",
+  "doi": "",
+  "links": {
+   "arxiv": "https://arxiv.org/abs/2612.48672",
+   "pdf": "https://arxiv.org/pdf/2612.48672"
+  },
+  "abstract": "We study gravitational fingering for two miscible fluids that move in a family of vertical tubes and exchange mass between them. The aims of the paper are threefold. First, we introduce a nonlocal model of gravitational fingering on a graphon for a measurable family of tubes with transverse connections described by a connected graphon. Second, we prove global well-posedness of the equivariant model, in which all tubes interact in the same way. The solution satisfies a maximum principle due to the upwind choice of the transverse flux. Third, we show that the mixing zone can have a rich structure: we construct propagating terraces, that is, consecutive traveling waves separated by regions of constant intermediate concentrations. For two tubes we recover the known terrace of two traveling waves, for $N$ tubes of positive weight we obtain $N$ waves, and for a partition of the tubes into infinitely many groups of positive weight we obtain infinitely many waves.",
+  "bibtex": "@misc{petrova2026graphon,\n  author = {Yulia Petrova and Sergey Tikhomirov and Yalchin Efendiev},\n  title = {A graphon model of gravitational fingering: well-posedness and infinite propagating terraces},\n  year = {2026},\n  eprint = {2612.48672},\n  archivePrefix = {arXiv},\n  primaryClass = {math.AP}\n}"
+ }
+];
 const PUBS = [
  {
   "id": "2026_kruzhkov",
@@ -301,15 +327,6 @@ const PUBS = [
  }
 ];
 const WIP = [
- {
-  "title": "Infinite cascade of traveling waves in a nonlocal model of gravitational fingering",
-  "authors": [
-   "Yulia Petrova",
-   "Sergey Tikhomirov",
-   "Yalchin Efendiev"
-  ],
-  "note": "in preparation"
- },
  {
   "title": "Classification of propagating terraces with N waves in the two-tubes model for Lax–Friedrichs discretization",
   "authors": [
